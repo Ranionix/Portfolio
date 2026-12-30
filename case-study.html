@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PulseX Case Study | Mehranna Maboudi, Game Engineering Student</title>
+<meta name="description" content="How I made PulseX, my first complete game: an endless 2D arcade space shooter built in Love2D.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#0f0b1a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mehranna Maboudi">
+<meta property="og:title" content="PulseX Case Study | Mehranna Maboudi, Game Engineering Student">
+<meta property="og:description" content="How I made PulseX, my first complete game: an endless 2D arcade space shooter built in Love2D.">
+<meta property="og:url" content="https://mehrannamaboudi.netlify.app/case-study.html">
+<meta property="og:image" content="https://mehrannamaboudi.netlify.app/img/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mehranna Maboudi, Game Engineering Student, next to a screenshot of the game Cry of Hounds.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){document.documentElement.setAttribute('data-theme',t);}}catch(e){}</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="contactbar" role="region" aria-label="Contact">
+    <span class="k">Contact</span>
+    <a href="mailto:mehrannamaboudi@gmail.com">mehrannamaboudi@gmail.com</a>
+    <a href="https://www.linkedin.com/in/mehrannamaboudi" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    <a href="https://github.com/Ranionix" target="_blank" rel="noopener noreferrer">GitHub</a>
+  </div>
+  <header class="top">
+    <a class="brand" href="index.html">Rani<span>Nix</span></a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="case-study.html" aria-current="page">Case Study: PulseX</a>
+      <a href="case-study-forage-crew.html">Case Study: Forage Crew</a>
+      <button class="toggle" id="theme-toggle" type="button">Light theme</button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <div class="pagehead">
+      <span class="eyebrow">Case study · Finished game</span>
+      <h1>PulseX</h1>
+      <p class="lead">My first complete game. An endless 2D arcade space shooter.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://ranionix.itch.io/pulsex" target="_blank" rel="noopener noreferrer">Play on itch.io</a>
+      </div>
+      <dl class="facts" aria-label="Project facts">
+        <div><dt>Role</dt><dd>Game design, code, and art</dd></div>
+        <div><dt>Tools</dt><dd>Love2D</dd></div>
+        <div><dt>Type</dt><dd>2D arcade shooter</dd></div>
+        <div><dt>Where</dt><dd>itch.io</dd></div>
+      </dl>
+    </div>
+
+    <section class="q" id="problem">
+      <span class="eyebrow">Problem</span>
+      <div class="body">
+        <h2>What was the problem?</h2>
+        <p>I wanted to make my first real game that other people can play.</p>
+        <p>The idea I chose is an endless arcade shooter. You fly a spaceship through an asteroid field and survive as long as you can.</p>
+      </div>
+    </section>
+
+    <section class="q" id="process">
+      <span class="eyebrow">Process</span>
+      <div class="body">
+        <h2>What was my process?</h2>
+        <ol class="steps">
+          <li><strong>Plan</strong><span>I planned the game first. The main actions are dodging asteroids, aiming, and shooting.</span></li>
+          <li><strong>Art</strong><span>I drew the game assets myself, as sprite sheets. You can see them below.</span></li>
+          <li><strong>Code</strong><span>I built the game in Love2D. Asteroids break into smaller pieces when you shoot them. Power-ups help you survive. Some boost your firepower and some give you health. The game shows your score and your health.</span></li>
+          <li><strong>Publish</strong><span>I published PulseX on itch.io, so anyone can play it.</span></li>
+          <li><strong>Playtest</strong><span>My friends played the game and told me what they thought.</span></li>
+        </ol>
+        <div class="sprites" aria-label="My sprite sheets">
+          <figure class="sprite">
+            <img src="img/pulsex-ship.png" width="576" height="135" loading="lazy" alt="Sprite sheet of the PulseX spaceship: a white ship with an orange engine flame, drawn in several animation frames.">
+            <figcaption>Spaceship animation</figcaption>
+          </figure>
+          <figure class="sprite">
+            <img src="img/pulsex-fire-rate.png" width="672" height="96" loading="lazy" alt="Sprite sheet of the fire rate power-up: a yellow circle with the letters FR, turning in several frames.">
+            <figcaption>Fire rate power-up</figcaption>
+          </figure>
+          <figure class="sprite">
+            <img src="img/pulsex-health.png" width="672" height="96" loading="lazy" alt="Sprite sheet of the health power-up: a green circle with a plus sign, turning in several frames.">
+            <figcaption>Health power-up</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="q" id="skills">
+      <span class="eyebrow">Skills</span>
+      <div class="body">
+        <h2>How did I combine different skills?</h2>
+        <div class="skillset">
+          <div><strong>Game design</strong><span>I decided how the game plays: what the player does, what the danger is, and what the rewards are.</span></div>
+          <div><strong>Code</strong><span>I turned those rules into a working game in Love2D.</span></div>
+          <div><strong>Drawing</strong><span>I drew the assets myself, so the game looks the way I imagined it.</span></div>
+        </div>
+        <p>Because I did the design, the code, and the art myself, the rules and the look of the game fit together.</p>
+      </div>
+    </section>
+
+    <section class="q" id="result">
+      <span class="eyebrow">Result</span>
+      <div class="body">
+        <h2>What was the result?</h2>
+        <div class="shots">
+          <img src="img/pulsex.jpg" width="798" height="592" loading="lazy" alt="PulseX screenshot: a small spaceship among gray asteroids on a black background, with the score and health at the top left and a yellow power-up.">
+        </div>
+        <p>PulseX is finished and playable on itch.io. My friends played it. They liked it a lot for a first game. They liked most that I drew the assets myself.</p>
+        <p>What I learned: I can take a game from an idea to a playable release.</p>
+        <p><a href="https://ranionix.itch.io/pulsex" target="_blank" rel="noopener noreferrer">Play PulseX on itch.io</a></p>
+      </div>
+    </section>
+
+    <nav class="pager" aria-label="Pages">
+      <a href="index.html">Back to Home</a>
+      <a href="case-study-forage-crew.html">Next case study: Forage Crew</a>
+    </nav>
+  </main>
+
+  <footer>© 2026 Mehranna Maboudi (RaniNix)</footer>
+</div>
+<script src="site.js"></script>
+
+</body>
+</html>

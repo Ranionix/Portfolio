@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ForageCrew 3D Case Study | Mehranna Maboudi, Game Engineering Student</title>
+<meta name="description" content="How I am building ForageCrew 3D, a 3D co-op island survival game for 2 to 8 players, in Godot.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#0f0b1a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mehranna Maboudi">
+<meta property="og:title" content="ForageCrew 3D Case Study | Mehranna Maboudi, Game Engineering Student">
+<meta property="og:description" content="How I am building ForageCrew 3D, a 3D co-op island survival game for 2 to 8 players, in Godot.">
+<meta property="og:url" content="https://mehrannamaboudi.netlify.app/case-study-forage-crew.html">
+<meta property="og:image" content="https://mehrannamaboudi.netlify.app/img/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mehranna Maboudi, Game Engineering Student, next to a screenshot of the game Cry of Hounds.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){document.documentElement.setAttribute('data-theme',t);}}catch(e){}</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="contactbar" role="region" aria-label="Contact">
+    <span class="k">Contact</span>
+    <a href="mailto:mehrannamaboudi@gmail.com">mehrannamaboudi@gmail.com</a>
+    <a href="https://www.linkedin.com/in/mehrannamaboudi" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    <a href="https://github.com/Ranionix" target="_blank" rel="noopener noreferrer">GitHub</a>
+  </div>
+  <header class="top">
+    <a class="brand" href="index.html">Rani<span>Nix</span></a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="case-study.html">Case Study: PulseX</a>
+      <a href="case-study-forage-crew.html" aria-current="page">Case Study: Forage Crew</a>
+      <button class="toggle" id="theme-toggle" type="button">Light theme</button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <div class="pagehead">
+      <span class="eyebrow">Case study · In progress</span>
+      <h1>ForageCrew 3D</h1>
+      <p class="lead">A co-op survival game where players need each other.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://github.com/Ranionix/ForageCrew3D" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+        <a class="btn ghost" href="https://forms.gle/Ysn1UfVbtu1fJSMM6" target="_blank" rel="noopener noreferrer">Answer the ForageCrew3D survey</a>
+      </div>
+      <dl class="facts" aria-label="Project facts">
+        <div><dt>Role</dt><dd>Game design and code</dd></div>
+        <div><dt>Tools</dt><dd>Godot 4.7, GodotSteam</dd></div>
+        <div><dt>Type</dt><dd>3D co-op survival</dd></div>
+        <div><dt>Status</dt><dd>In progress</dd></div>
+        <div><dt>Course</dt><dd>GAM101 final project</dd></div>
+      </dl>
+    </div>
+
+    <section class="q" id="problem">
+      <span class="eyebrow">Problem</span>
+      <div class="body">
+        <h2>What was the problem?</h2>
+        <p>I wanted to make a co-op survival game where players must work together.</p>
+        <p>It was my final project for GAM101, Foundations of Interactive Game Design at the University of Silicon Valley. I did not have enough time, so I used AI to help with debugging and to build some mechanics.</p>
+        <p>ForageCrew 3D is the 3D version of my browser game Forage Crew. In it, 2 to 8 players share one island. They find resources, manage their hunger and health, and try to survive for three days.</p>
+      </div>
+    </section>
+
+    <section class="q" id="process">
+      <span class="eyebrow">Process</span>
+      <div class="body">
+        <h2>What was my process?</h2>
+        <ol class="steps">
+          <li><strong>Plan</strong><span>I planned the rules for the team. I also planned player roles for later.</span></li>
+          <li><strong>Build</strong><span>I am building the island and the game in Godot 4.7, with online multiplayer through Steam.</span></li>
+          <li><strong>Playtest</strong><span>My friends played the game.</span></li>
+          <li><strong>Improve</strong><span>I keep working on the game and use feedback to decide what to do next.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="q" id="skills">
+      <span class="eyebrow">Skills</span>
+      <div class="body">
+        <h2>How did I combine different skills?</h2>
+        <div class="skillset">
+          <div><strong>Game design</strong><span>I design the rules for resources, hunger, health and survival.</span></div>
+          <div><strong>Code</strong><span>I build the game and its systems in Godot. AI helped me with debugging and with some mechanics.</span></div>
+        </div>
+        <p>Because I do both, I can try a design idea in the game myself.</p>
+      </div>
+    </section>
+
+    <section class="q" id="how-to-play">
+      <span class="eyebrow">Controls</span>
+      <div class="body">
+        <h2>How to play</h2>
+        <p>Move with WASD or the arrow keys, jump with Space, and sprint with Shift. Press E to pick up, F to use an item or read the field guide, G to drop it, and 1 to 4 to choose an inventory slot.</p>
+        <p>You can collect mushrooms, flowers and Laetiporus. At the end, you see collection statistics and the winner.</p>
+      </div>
+    </section>
+
+    <section class="q" id="result">
+      <span class="eyebrow">Result</span>
+      <div class="body">
+        <h2>What was the result?</h2>
+        <div class="shots">
+          <figure class="shot"><img src="img/forage-now.webp" width="480" height="270" loading="lazy" alt="ForageCrew 3D now: a teal player and a red player with the name RustyFern667 on a green island by the sea, with inventory slots, health and hunger bars, and a Day 1 label."><figcaption>Now</figcaption></figure>
+          <figure class="shot"><img src="img/forage.jpg" width="1598" height="899" loading="lazy" alt="ForageCrew 3D screenshot: a snowy low-poly forest with pine trees. A yellow capsule is close to the camera and a red capsule character with eyes stands in the distance."><figcaption>Before</figcaption></figure>
+        </div>
+        <p>The current prototype has online multiplayer through Steam lobbies, a four-slot inventory, hunger and health, a day and night cycle, and end-of-round results. Player roles, crafting and enemies are not in the game yet.</p>
+        <p>ForageCrew 3D is not finished. My friends played it. They had higher expectations for this game than for PulseX, because the idea is bigger.</p>
+        <p>What I learned so far: a bigger idea brings higher expectations. I keep building the game, and the code is on GitHub.</p>
+        <p><a href="https://github.com/Ranionix/ForageCrew3D" target="_blank" rel="noopener noreferrer">View ForageCrew 3D on GitHub</a></p>
+        <p>Did you play it? Tell me how it ran on your computer. <a href="https://forms.gle/Ysn1UfVbtu1fJSMM6" target="_blank" rel="noopener noreferrer">Answer the ForageCrew3D survey</a></p>
+      </div>
+    </section>
+
+    <nav class="pager" aria-label="Pages">
+      <a href="case-study.html">Previous case study: PulseX</a>
+      <a href="index.html">Back to Home</a>
+    </nav>
+  </main>
+
+  <footer>© 2026 Mehranna Maboudi (RaniNix)</footer>
+</div>
+<script src="site.js"></script>
+
+</body>
+</html>
